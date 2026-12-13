@@ -4,11 +4,11 @@ This project simulates a swarm of robots creating a map of its virtual environme
 ## Discover topology through teamwork
 
 - **Brownian Motion Simulation:**  
-  Robots wander randomly across the environment, interacting when they meet.
+  Robots roam randomly in the environment.
 - **Contact Event Logging:**  
-  Every robot encounter is recorded with time, location, and participants.
+  Each contact between robots is recorded. Time, location, and robot identity are logged.
 - **Topological Mapping:**  
-  After the simulation, Betti numbers are computed from the resulting contact graph, unveiling the environment’s topological landscape.
+  For each simulation run, Betti numbers can be computed. The contact graph unveils the topological shape of the environment.
 - **Multiple Gazebo Worlds:**  
   Explore two environments: `basic.world` and `cafe.world` (default). Both feature open planes with obstacles.
 
